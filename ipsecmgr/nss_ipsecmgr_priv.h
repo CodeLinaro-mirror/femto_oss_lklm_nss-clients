@@ -1,6 +1,6 @@
 /*
  * ********************************************************************************
- * Copyright (c) 2016-2017, The Linux Foundation. All rights reserved.
+ * Copyright (c) 2016-2017, 2019, The Linux Foundation. All rights reserved.
  * Permission to use, copy, modify, and/or distribute this software for any
  * purpose with or without fee is hereby granted, provided that the above
  * copyright notice and this permission notice appear in all copies.
@@ -97,7 +97,7 @@
 #define NSS_IPSECMGR_MAX_BUF_SZ 2048
 #define NSS_IPSECMGR_PROTO_NEXT_HDR_ANY 0xff
 
-#define NSS_IPSECMGR_V6_SUBNET_BITS (sizeof(uint32_t) * 2 * BITS_PER_BYTE)
+#define NSS_IPSECMGR_V6_SUBNET_BITS (sizeof(uint32_t) * 4 * BITS_PER_BYTE)
 
 #define NSS_IPSECMGR_SA_STATS_SIZE 512
 #define NSS_IPSECMGR_SUBNET_STATS_SIZE 100
